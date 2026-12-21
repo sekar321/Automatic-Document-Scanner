@@ -1,0 +1,33 @@
+image,success,processed,processing_mode,failure_reason,runtime_sec
+raw1.jpeg,False,True,fallback_full_frame,Batas dokumen tidak terdeteksi; fallback seluruh frame digunakan.,0.09498709199999666
+raw10.jpeg,True,True,detected_document,,0.08063559200002146
+raw11.jpeg,True,True,detected_document,,0.0857782290000273
+raw12.jpeg,True,True,detected_document,,0.08441632199998139
+raw13.jpeg,False,True,fallback_full_frame,Batas dokumen tidak terdeteksi; fallback seluruh frame digunakan.,0.08193187000000535
+raw14.jpeg,True,True,detected_document,,0.08322148399997786
+raw15.jpeg,False,True,fallback_full_frame,Batas dokumen tidak terdeteksi; fallback seluruh frame digunakan.,0.08664374999995061
+raw16.jpeg,True,True,detected_document,,0.08010041699998283
+raw17.jpeg,True,True,detected_document,,0.08778884399998788
+raw18.jpeg,True,True,detected_document,,0.0803402839999876
+raw19.jpeg,True,True,detected_document,,0.08515175599995928
+raw2.jpeg,True,True,detected_document,,0.08488518600000816
+raw20.jpeg,True,True,detected_document,,0.08433692500000234
+raw21.jpeg,True,True,detected_document,,0.08312932700005149
+raw22.jpeg,True,True,detected_document,,0.09260604299998931
+raw23.jpeg,True,True,detected_document,,0.07688346100002263
+raw24.jpeg,True,True,detected_document,,0.0831818300000009
+raw25.jpeg,True,True,detected_document,,0.07620102099997439
+raw26.jpeg,True,True,detected_document,,0.0858576670000275
+raw27.jpeg,True,True,detected_document,,0.07773044599997547
+raw28.jpeg,True,True,detected_document,,0.07837618399997837
+raw29.jpeg,True,True,detected_document,,0.10355124799997384
+raw3.jpeg,True,True,detected_document,,0.08001231999998026
+raw30.jpeg,True,True,detected_document,,0.07969824100001688
+raw31.jpeg,True,True,detected_document,,0.09140771100004486
+raw32.jpeg,True,True,detected_document,,0.08161170200003198
+raw4.jpeg,True,True,detected_document,,0.07650342400000909
+raw5.jpeg,False,True,fallback_full_frame,Batas dokumen tidak terdeteksi; fallback seluruh frame digunakan.,0.08336759999997412
+raw6.jpeg,True,True,detected_document,,0.07968913700000257
+raw7.jpeg,False,True,fallback_full_frame,Batas dokumen tidak terdeteksi; fallback seluruh frame digunakan.,0.08352628099999038
+raw8.jpeg,True,True,detected_document,,0.08536055100000794
+raw9.jpeg,True,True,detected_document,,0.09854352100001051

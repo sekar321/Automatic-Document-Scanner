@@ -1,0 +1,33 @@
+image,document_detected,processed,processing_mode,failure_reason,runtime_sec,corner_file,perspective_file,enhanced_file
+raw1.jpeg,False,True,fallback_full_frame,Batas dokumen tidak terdeteksi; fallback seluruh frame digunakan.,0.08156463400001712,01_corner_detection/raw1_corners.jpg,03_perspective_corrected/raw1_perspective.jpg,02_enhanced_results/raw1_enhanced.jpg
+raw10.jpeg,True,True,detected_document,,0.08055049500001132,01_corner_detection/raw10_corners.jpg,03_perspective_corrected/raw10_perspective.jpg,02_enhanced_results/raw10_enhanced.jpg
+raw11.jpeg,True,True,detected_document,,0.09082880400001159,01_corner_detection/raw11_corners.jpg,03_perspective_corrected/raw11_perspective.jpg,02_enhanced_results/raw11_enhanced.jpg
+raw12.jpeg,True,True,detected_document,,0.08514323200000717,01_corner_detection/raw12_corners.jpg,03_perspective_corrected/raw12_perspective.jpg,02_enhanced_results/raw12_enhanced.jpg
+raw13.jpeg,False,True,fallback_full_frame,Batas dokumen tidak terdeteksi; fallback seluruh frame digunakan.,0.10519852099997706,01_corner_detection/raw13_corners.jpg,03_perspective_corrected/raw13_perspective.jpg,02_enhanced_results/raw13_enhanced.jpg
+raw14.jpeg,True,True,detected_document,,0.08177116699999942,01_corner_detection/raw14_corners.jpg,03_perspective_corrected/raw14_perspective.jpg,02_enhanced_results/raw14_enhanced.jpg
+raw15.jpeg,False,True,fallback_full_frame,Batas dokumen tidak terdeteksi; fallback seluruh frame digunakan.,0.08798107100000152,01_corner_detection/raw15_corners.jpg,03_perspective_corrected/raw15_perspective.jpg,02_enhanced_results/raw15_enhanced.jpg
+raw16.jpeg,True,True,detected_document,,0.08041302300000552,01_corner_detection/raw16_corners.jpg,03_perspective_corrected/raw16_perspective.jpg,02_enhanced_results/raw16_enhanced.jpg
+raw17.jpeg,True,True,detected_document,,0.08688989400002356,01_corner_detection/raw17_corners.jpg,03_perspective_corrected/raw17_perspective.jpg,02_enhanced_results/raw17_enhanced.jpg
+raw18.jpeg,True,True,detected_document,,0.08380178199996635,01_corner_detection/raw18_corners.jpg,03_perspective_corrected/raw18_perspective.jpg,02_enhanced_results/raw18_enhanced.jpg
+raw19.jpeg,True,True,detected_document,,0.07771538200000805,01_corner_detection/raw19_corners.jpg,03_perspective_corrected/raw19_perspective.jpg,02_enhanced_results/raw19_enhanced.jpg
+raw2.jpeg,True,True,detected_document,,0.0803234390000398,01_corner_detection/raw2_corners.jpg,03_perspective_corrected/raw2_perspective.jpg,02_enhanced_results/raw2_enhanced.jpg
+raw20.jpeg,True,True,detected_document,,0.08568147599999065,01_corner_detection/raw20_corners.jpg,03_perspective_corrected/raw20_perspective.jpg,02_enhanced_results/raw20_enhanced.jpg
+raw21.jpeg,True,True,detected_document,,0.09802626499998723,01_corner_detection/raw21_corners.jpg,03_perspective_corrected/raw21_perspective.jpg,02_enhanced_results/raw21_enhanced.jpg
+raw22.jpeg,True,True,detected_document,,0.08331603400000631,01_corner_detection/raw22_corners.jpg,03_perspective_corrected/raw22_perspective.jpg,02_enhanced_results/raw22_enhanced.jpg
+raw23.jpeg,True,True,detected_document,,0.07624879600001577,01_corner_detection/raw23_corners.jpg,03_perspective_corrected/raw23_perspective.jpg,02_enhanced_results/raw23_enhanced.jpg
+raw24.jpeg,True,True,detected_document,,0.08460586599994713,01_corner_detection/raw24_corners.jpg,03_perspective_corrected/raw24_perspective.jpg,02_enhanced_results/raw24_enhanced.jpg
+raw25.jpeg,True,True,detected_document,,0.1230002499999614,01_corner_detection/raw25_corners.jpg,03_perspective_corrected/raw25_perspective.jpg,02_enhanced_results/raw25_enhanced.jpg
+raw26.jpeg,True,True,detected_document,,0.1388951419999671,01_corner_detection/raw26_corners.jpg,03_perspective_corrected/raw26_perspective.jpg,02_enhanced_results/raw26_enhanced.jpg
+raw27.jpeg,True,True,detected_document,,0.11894511399998464,01_corner_detection/raw27_corners.jpg,03_perspective_corrected/raw27_perspective.jpg,02_enhanced_results/raw27_enhanced.jpg
+raw28.jpeg,True,True,detected_document,,0.11885372299997243,01_corner_detection/raw28_corners.jpg,03_perspective_corrected/raw28_perspective.jpg,02_enhanced_results/raw28_enhanced.jpg
+raw29.jpeg,True,True,detected_document,,0.12628719299999602,01_corner_detection/raw29_corners.jpg,03_perspective_corrected/raw29_perspective.jpg,02_enhanced_results/raw29_enhanced.jpg
+raw3.jpeg,True,True,detected_document,,0.12601899599997068,01_corner_detection/raw3_corners.jpg,03_perspective_corrected/raw3_perspective.jpg,02_enhanced_results/raw3_enhanced.jpg
+raw30.jpeg,True,True,detected_document,,0.12910038600000462,01_corner_detection/raw30_corners.jpg,03_perspective_corrected/raw30_perspective.jpg,02_enhanced_results/raw30_enhanced.jpg
+raw31.jpeg,True,True,detected_document,,0.14723674900000105,01_corner_detection/raw31_corners.jpg,03_perspective_corrected/raw31_perspective.jpg,02_enhanced_results/raw31_enhanced.jpg
+raw32.jpeg,True,True,detected_document,,0.12818173699997715,01_corner_detection/raw32_corners.jpg,03_perspective_corrected/raw32_perspective.jpg,02_enhanced_results/raw32_enhanced.jpg
+raw4.jpeg,True,True,detected_document,,0.1156401849999611,01_corner_detection/raw4_corners.jpg,03_perspective_corrected/raw4_perspective.jpg,02_enhanced_results/raw4_enhanced.jpg
+raw5.jpeg,False,True,fallback_full_frame,Batas dokumen tidak terdeteksi; fallback seluruh frame digunakan.,0.12251928300003101,01_corner_detection/raw5_corners.jpg,03_perspective_corrected/raw5_perspective.jpg,02_enhanced_results/raw5_enhanced.jpg
+raw6.jpeg,True,True,detected_document,,0.12326034199998048,01_corner_detection/raw6_corners.jpg,03_perspective_corrected/raw6_perspective.jpg,02_enhanced_results/raw6_enhanced.jpg
+raw7.jpeg,False,True,fallback_full_frame,Batas dokumen tidak terdeteksi; fallback seluruh frame digunakan.,0.1301601590000132,01_corner_detection/raw7_corners.jpg,03_perspective_corrected/raw7_perspective.jpg,02_enhanced_results/raw7_enhanced.jpg
+raw8.jpeg,True,True,detected_document,,0.13681652700000768,01_corner_detection/raw8_corners.jpg,03_perspective_corrected/raw8_perspective.jpg,02_enhanced_results/raw8_enhanced.jpg
+raw9.jpeg,True,True,detected_document,,0.12029766400002018,01_corner_detection/raw9_corners.jpg,03_perspective_corrected/raw9_perspective.jpg,02_enhanced_results/raw9_enhanced.jpg
